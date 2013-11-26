@@ -1,10 +1,10 @@
 The model is a singleton that holds tinformations like:
-* list of classes 
-* relations between classes 
+* List of classes 
+* Relations between classes 
 * Indexes
-* keys
+* Keys
 * Roules
 * Database binding
 * Roules
-* represebtations (views of classes)
+* Representations (views of classes)
 
