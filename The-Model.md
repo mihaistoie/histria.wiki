@@ -1,4 +1,4 @@
-The model is a singleton that holds tinformations like:
+The model is a singleton that holds informations like:
 * List of classes 
 * Relations between classes 
 * Indexes
