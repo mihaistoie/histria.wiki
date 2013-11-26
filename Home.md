@@ -1,0 +1,1 @@
+Welcome to the sikia wiki!
