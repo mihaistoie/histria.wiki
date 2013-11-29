@@ -1,5 +1,4 @@
 
-
 ```
 [Display("Customer", Description = "Customer Class")]
 public class Customer : InterceptedObject
@@ -9,7 +8,7 @@ public class Customer : InterceptedObject
   [Display("Last Name", Description = "Last Name of Customer")]
   public string LastName { get; set; }
 }
-
+```
 Types of classes 
 
 * Persistent Class 
