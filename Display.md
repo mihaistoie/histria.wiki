@@ -1,5 +1,4 @@
 ```c#
-
 [Display("Customer", Description = "Customer Class")]
 public class Customer : InterceptedObject
 {
@@ -7,7 +6,7 @@ public class Customer : InterceptedObject
 }
 ```
 
-
+```c#
 [Display("Customer", Description = "@getClassDescription")]
 public class Customer : InterceptedObject
 {
