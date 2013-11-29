@@ -1,0 +1,11 @@
+An enum type is a special data type that enables for a variable to be a set of predefined constants.
+
+```
+[Display("Gender", Description = "Gender of Customer")]
+public enum Gender 
+{
+  [Display("Male")]
+  Male,
+  [Display("Female")]
+  Female 
+};
