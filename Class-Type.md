@@ -11,8 +11,6 @@
         [Display("Full Name", Description = "Full Name of Customer")]
         public virtual string FullName { get; set; }
 
-        [Rule("Propagation", Property = "FirstName")]
-        [Rule("Propagation", Property = "LastName")]
         [Display("Calculate Full Name", Description = "Calculate Full Name")]
         protected virtual void CalculatePersistentFullName()
         {
