@@ -1,3 +1,5 @@
+To create a Model class of your own, you extend "InterceptedObject" and provide instance properties and instance methods.
+
 ```c#
     [Display("Customer", Description = "Class Customer")]
     public class Customer : InterceptedObject
