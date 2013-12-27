@@ -1,4 +1,4 @@
-To create a Model class of your own, you extend "InterceptedObject" and provide instance properties and instance methods.
+To create a Model class (Entity) of your own, you extend "InterceptedObject" and provide instance properties and instance methods.
 
 ```c#
     [Display("Customer", Description = "Class Customer")]
@@ -20,7 +20,7 @@ To create a Model class of your own, you extend "InterceptedObject" and provide 
         }
     }
 ```
-Types of classes 
+Types of entities
 
 * Persistent Class 
 * Service Class 
