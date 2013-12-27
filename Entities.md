@@ -20,11 +20,13 @@ To create a Model class (Entity) of your own, you extend "InterceptedObject" and
         }
     }
 ```
+
+We use [attributes](https://github.com/mihaistoie/sikia/wiki/Attributes) to associate declarative information to entity. 
+
 Types of entities
 
 * Persistent Class 
 * Service Class 
 * Parameter Class
 * Process Class
-
 
