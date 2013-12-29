@@ -1,4 +1,4 @@
 Welcome to the sikia wiki!
 
-[Entities](./Entities)
-[Associations](./Associations)
+* [Entities](./wiki/Entities)
+* [Associations](./wiki/Associations)
