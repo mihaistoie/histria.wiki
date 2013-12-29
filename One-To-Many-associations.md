@@ -1,4 +1,4 @@
-One-To-Many associations
+### One-To-Many Composition
 
 ```c#
     public class HumanBody: InterceptedObject
@@ -16,5 +16,22 @@ One-To-Many associations
          /* belongs to Body */ 
         [Relation(Relation.Composition, Inv="Hands", "BodyId=Body")]
         public virtual BelongsTo<HumanBody> Body{ get; }
+    }
+```
+
+### One-To-Many Association
+
+```c#
+    public class User: InterceptedObject
+    {
+        /* has many projects*/
+        [Relation(Relation.Association, Inv="Initiator")] /* Min = 0, Max = */
+        public virtual HasMany<Project> Projects{ get; }
+    }
+
+    public class Project: InterceptedObject
+    {
+        [Relation(Relation.Association, Inv="Projects")]
+        public virtual HasOne<Project> Initiator{ get; }
     }
 ```
