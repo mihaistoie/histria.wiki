@@ -1,7 +1,5 @@
 Welcome to the sikia wiki!
 
-* Data modeling 
-** [Entities](./wiki/Entities)
-** [Associations](./wiki/Associations)
+* Data modeling [./wiki/Data modeling]
 * Database binding
 * User interface
