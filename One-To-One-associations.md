@@ -2,17 +2,15 @@ An One-To-One association is connecting one source with exactly one target.
 
 One-Way Association: 
 ```c#
-    public class Project: InterceptedObject
+    public class HumanBody: InterceptedObject
     {
-        [Relation(Relation.Association)]
-        public virtual HasOne<User> Initiator { get; set; }
+        [Relation(Relation.Composition)]
+        public virtual HasOne<Nose> Nose{ get; set; }
     }
-```
-One Way Association: 
-```c#
-    public class Project: InterceptedObject
+
+    public class Nose: InterceptedObject
     {
-        [Relation(Relation.Association)]
-        public virtual HasOne<User> Initiator { get; set; }
+        [Relation(Relation.Composition)]
+        public virtual BelongsTo<HumanBody> Human{ get; set; }
     }
 ```
