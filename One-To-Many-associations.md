@@ -6,16 +6,16 @@
         /* primary key */
         public virtual string Body { get; set; }
         /* has two hands */
-        [Relation(Relation.Composition, Inv="Body", Min=2, Max=2)]
-        public virtual HasMany<Hand> Hands{ get; }
+        [Association(Relation.Composition, Inv="Body", Min=2, Max=2)]
+        public virtual HasMany<Hand> Hands { get; set; }
     }
 
      public class Hand: InterceptedObject
     {
         public virtual string BodyId { get; set; }
          /* belongs to Body */ 
-        [Relation(Relation.Composition, Inv="Hands", "BodyId=Body")]
-        public virtual BelongsTo<HumanBody> Body{ get; }
+        [Association(Relation.Composition, Inv="Hands", Link="BodyId=Body")]
+        public virtual BelongsTo<HumanBody> Body { get; set; }
     }
 ```
 
@@ -26,13 +26,13 @@
     {
         /* has many projects*/
         [Relation(Relation.Association, Inv="Initiator")] 
-        public virtual HasMany<Project> Projects{ get; }
+        public virtual HasMany<Project> Projects { get; set; }
     }
 
     public class Project: InterceptedObject
     {
-        [Relation(Relation.Association, Inv="Projects")]
-        public virtual HasOne<User> Initiator{ get; }
+        [Association(Relation.Association, Inv="Projects")]
+        public virtual HasOne<User> Initiator { get; set; }
     }
 ```
 
@@ -45,8 +45,7 @@
 
     public class Project: InterceptedObject
     {
-        [Relation(Relation.Association)]
-        [Required]
-        public virtual HasOne<User> Initiator{ get; }
+        [Association(Relation.Association)]
+        public virtual HasOne<User> Initiator { get; set; }
     }
 ```
