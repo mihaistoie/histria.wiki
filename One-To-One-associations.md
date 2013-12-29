@@ -4,13 +4,13 @@ One-Way Association:
 ```c#
     public class HumanBody: InterceptedObject
     {
-        [Relation(Relation.Composition)]
+        [Relation(Relation.Composition, Inv="Human")]
         public virtual HasOne<Nose> Nose{ get; set; }
     }
 
     public class Nose: InterceptedObject
     {
-        [Relation(Relation.Composition)]
+        [Relation(Relation.Composition, Inv="Nose")]
         public virtual BelongsTo<HumanBody> Human{ get; set; }
     }
 ```
