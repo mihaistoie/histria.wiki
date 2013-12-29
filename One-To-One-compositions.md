@@ -38,7 +38,7 @@ For entities that use uuids:
 ```
 
 
-###  Composition that uses embedded
+###  Embedded composition 
 
 ```c#
     public class HumanBody: InterceptedObject
