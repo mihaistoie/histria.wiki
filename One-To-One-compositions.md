@@ -19,6 +19,25 @@ An One-To-One composition is connecting one source with exactly one target.
         public virtual BelongsTo<HumanBody> Body{ get; set; }
     }
 ```
+
+For entities that use uuids: 
+```c#
+    public class HumanBody: InterceptedObject
+    {
+        /* has Nose */
+        [Relation(Relation.Composition, Inv="Body", Min=1)]
+        public virtual HasOne<Nose> Nose{ get; set; }
+    }
+
+     public class Nose: InterceptedObject
+    {
+         /* belongs to Body */ 
+        [Relation(Relation.Composition, Inv="Nose")] // "body_id=id"
+        public virtual BelongsTo<HumanBody> Body{ get; set; }
+    }
+```
+
+
 ###  Composition that uses embedded
 
 ```c#
