@@ -1,2 +1,2 @@
-** [Enities](./wiki/Entities)
-** [Associations](./wiki/Associations)
+* [Enities](./wiki/Entities)
+* [Associations](./wiki/Associations)
