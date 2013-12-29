@@ -25,13 +25,28 @@
     public class User: InterceptedObject
     {
         /* has many projects*/
-        [Relation(Relation.Association, Inv="Initiator")] /* Min = 0, Max = */
+        [Relation(Relation.Association, Inv="Initiator")] 
         public virtual HasMany<Project> Projects{ get; }
     }
 
     public class Project: InterceptedObject
     {
         [Relation(Relation.Association, Inv="Projects")]
-        public virtual HasOne<Project> Initiator{ get; }
+        public virtual HasOne<User> Initiator{ get; }
+    }
+```
+
+### One-Way Association
+
+```c#
+    public class User: InterceptedObject
+    {
+    }
+
+    public class Project: InterceptedObject
+    {
+        [Relation(Relation.Association)]
+        [Required]
+        public virtual HasOne<User> Initiator{ get; }
     }
 ```
