@@ -1,0 +1,1 @@
+An One-To-One association is connecting one source with exactly one target.
