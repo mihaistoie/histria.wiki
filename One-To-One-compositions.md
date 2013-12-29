@@ -1,6 +1,4 @@
-An One-To-One association is connecting one source with exactly one target.
-
-One-To-One composition
+An One-To-One composition is connecting one source with exactly one target.
 
 ```c#
     public class HumanBody: InterceptedObject
