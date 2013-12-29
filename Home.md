@@ -1,5 +1,5 @@
 Welcome to the sikia wiki!
 
-* [Data modeling] (./wiki/Data modeling)
+* [Data Modeling] (./wiki/Data modeling)
 * Database binding
 * User interface
