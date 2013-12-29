@@ -1,5 +1,6 @@
 An One-To-One composition is connecting one source with exactly one target.
 
+### Composition that uses reference
 ```c#
     public class HumanBody: InterceptedObject
     {
@@ -10,11 +11,27 @@ An One-To-One composition is connecting one source with exactly one target.
         public virtual HasOne<Nose> Nose{ get; set; }
     }
 
-    public class Nose: InterceptedObject
+     public class Nose: InterceptedObject
     {
         public virtual string BodyId { get; set; }
          /* belongs to Body */ 
         [Relation(Relation.Composition, Inv="Nose", "BodyId=Body")]
+        public virtual BelongsTo<HumanBody> Body{ get; set; }
+    }
+```
+###  Composition that uses embedded
+
+```c#
+    public class HumanBody: InterceptedObject
+    {
+        [Relation(Relation.Embedded, Inv="Body")]
+        public virtual HasOne<Nose> Nose{ get; set; }
+    }
+
+    public class Nose: InterceptedObject
+    {
+         /* belongs to Body */ 
+        [Relation(Relation.Embedded, Inv="Nose")]
         public virtual BelongsTo<HumanBody> Body{ get; set; }
     }
 ```
