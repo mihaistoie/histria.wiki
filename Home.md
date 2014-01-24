@@ -1,5 +1,5 @@
 Welcome to the sikia wiki!
 
-* [Data Modeling] (./wiki/Data-modeling)
-* [Database mapping] (./wiki/Database-Mapping)
+* [Data Modeling] (./Data-modeling)
+* [Database mapping] (./Database-Mapping)
 * User interface
