@@ -1,6 +1,6 @@
 An One-To-One composition is connecting one source with exactly one target.
 
-![Composition](https://github.com/mihaistoie/sikia/blob/master/images/composition.png)
+![Composition](https://raw.github.com/mihaistoie/sikia/blob/master/images/composition.png)
 
 ### Composition that uses reference
 ```c#
