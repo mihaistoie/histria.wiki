@@ -4,7 +4,7 @@
     public class HumanBody: InterceptedObject
     {
         /* primary key */
-        public virtual string Body { get; set; }
+        public virtual string Id { get; set; }
         /* has two hands */
         [Association(Relation.Composition, Inv="Body", Min=2, Max=2)]
         public virtual HasMany<Hand> Hands { get; set; }
@@ -12,10 +12,13 @@
 
      public class Hand: InterceptedObject
     {
-        public virtual string BodyId { get; set; }
-         /* belongs to Body */ 
-        [Association(Relation.Composition, Inv="Hands", Link="BodyId=Body")]
-        public virtual BelongsTo<HumanBody> Body { get; set; }
+       /* primary key */
+       public virtual string Id { get; set; }
+       /* foreign key */
+       public virtual string BodyId { get; set; }
+       /* belongs to Body */ 
+       [Association(Relation.Composition, Inv="Hands", ForeignKey="BodyId")]
+       public virtual BelongsTo<HumanBody> Body { get; set; }
     }
 ```
 
