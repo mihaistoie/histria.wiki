@@ -7,7 +7,7 @@ An One-To-One composition is connecting one source with exactly one target.
     public class HumanBody : InterceptedObject
     {
         /* Primary key */ 
-        public virtual string Body { get; set; }
+        public virtual string Id { get; set; }
         /* Human body has one nose */ 
         [Association(Relation.Composition, Inv = "Body", Min = 1)]
         public virtual HasOne<Nose> Nose { get; set; }
@@ -15,6 +15,9 @@ An One-To-One composition is connecting one source with exactly one target.
 
     public class Nose: InterceptedObject
     {
+        /* Primary key */ 
+        public virtual string Id { get; set; }
+         /* Foreign key */ 
         public virtual string BodyId { get; set; }
         /* Belongs to Body */
         [Association(Relation.Composition, Inv = "Nose", ForeignKey = "BodyId")]
