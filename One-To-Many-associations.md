@@ -1,12 +1,12 @@
 ### One-To-Many Composition
-
+![Composition](https://raw.github.com/mihaistoie/sikia/master/images/composition1n.png)
 ```c#
     public class HumanBody: InterceptedObject
     {
         /* primary key */
         public virtual string Id { get; set; }
         /* has two hands */
-        [Association(Relation.Composition, Inv="Body", Min=2, Max=2)]
+        [Association(Relation.Composition, Inv="Body", Min=0, Max=2)]
         public virtual HasMany<Hand> Hands { get; set; }
     }
 
