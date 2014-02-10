@@ -23,7 +23,7 @@
 ```
 
 ### One-To-Many Association
-
+![Association](https://raw.github.com/mihaistoie/sikia/master/images/association1-n.png)
 ```c#
     public class User: InterceptedObject
     {
