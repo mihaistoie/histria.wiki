@@ -40,7 +40,7 @@
 ```
 
 ### One-Way Association
-
+![One-way association](https://raw.github.com/mihaistoie/sikia/master/images/associationoaneway1-n.png)
 ```c#
     public class User: InterceptedObject
     {
