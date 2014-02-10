@@ -17,7 +17,7 @@ An One-To-One composition is connecting one source with exactly one target.
     {
         public virtual string BodyId { get; set; }
         /* Belongs to Body */
-        [Association(Relation.Composition, Inv = "Nose", Link = "BodyId=Body")]
+        [Association(Relation.Composition, Inv = "Nose", ForeignKey = "BodyId")]
         public virtual BelongsTo<HumanBody> Body { get; set; }
     }
 ```
@@ -34,7 +34,7 @@ For entities that use uuids:
     public class Nose: InterceptedObject
     {
          /* belongs to Body */ 
-        [Association(Relation.Composition, Inv="Nose")] // "body_id=id"
+        [Association(Relation.Composition, Inv="Nose")] // ForeignKey="uidBody"
         public virtual BelongsTo<HumanBody> Body { get; set; }
     }
 ```
