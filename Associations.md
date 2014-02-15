@@ -1,3 +1,3 @@
-1. [One-To-One associations](./One-To-One-compositions)
-2. [One-To-Many associations](./One-To-Many associations)
-3. [Many-To-Many associations](./Many-To-Many associations)
+1. [One-To-One Relationships](./One-To-One-compositions)
+2. [One-To-Many Relationships](./One-To-Many associations)
+3. [Many-To-Many Relationships](./Many-To-Many associations)
