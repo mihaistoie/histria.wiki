@@ -1,2 +1,2 @@
 * [Enities](./Entities)
-* [Associations](./Associations)
+* [Relationship](./Associations)
