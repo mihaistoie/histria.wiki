@@ -27,3 +27,5 @@ The solution is to declare an another entity (associative entity) to hold the ne
        public virtual HasMany<UserApp> Users { get; set; }
     }
 ```
+
+There are 2 way to associate two objets: 
