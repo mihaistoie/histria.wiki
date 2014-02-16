@@ -6,3 +6,22 @@ The solution is to declare an another entity (associative entity) to hold the ne
 
 ![Many to Many Association](https://raw.github.com/mihaistoie/sikia/master/images/ManyToManyWithAssociate.png)
 
+```c#
+    public class User: InterceptedObject
+    {
+        [Association(Relation.Composition, Inv="User", Min=0, Max=2)]
+        public virtual HasMany<UserApp> Applications { get; set; }
+    }
+    public class UserApp: InterceptedObject
+    {
+       [Association(Relation.Composition, Inv="Applications")]
+       public virtual BelongsTo<User> User { get; set; }
+       [Association(Relation.Association, Inv="Users")]
+       public virtual HasOne<Application> Application { get; set; }
+    }
+    public class Application: InterceptedObject
+    {
+       [Association(Relation.Association, Inv="Application")]
+       public virtual HasMany<UserApp> Users { get; set; }
+    }
+```
