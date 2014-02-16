@@ -1,6 +1,7 @@
 ### One-To-Many Composition
 ![Composition](https://raw.github.com/mihaistoie/sikia/master/images/composition1n.png)
 ```c#
+    [PrimaryKey("Id")]
     public class HumanBody: InterceptedObject
     {
         /* primary key */
@@ -9,7 +10,7 @@
         [Association(Relation.Composition, Inv="Body", Min=0, Max=2)]
         public virtual HasMany<Hand> Hands { get; set; }
     }
-
+    [PrimaryKey("Id")]
      public class Hand: InterceptedObject
     {
        /* primary key */
