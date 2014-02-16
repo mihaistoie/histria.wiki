@@ -4,6 +4,7 @@ An One-To-One composition is connecting one source with exactly one target.
 
 ### Composition that uses reference
 ```c#
+    [PrimaryKey("Id")]
     public class HumanBody : InterceptedObject
     {
         /* Primary key */ 
@@ -12,7 +13,7 @@ An One-To-One composition is connecting one source with exactly one target.
         [Association(Relation.Composition, Inv = "Body", Min = 1)]
         public virtual HasOne<Nose> Nose { get; set; }
     }
-
+    [PrimaryKey("Id")]
     public class Nose: InterceptedObject
     {
         /* Primary key */ 
