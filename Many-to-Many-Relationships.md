@@ -28,4 +28,10 @@ The solution is to declare an another entity (associative entity) to hold the ne
     }
 ```
 
-There are 2 way to associate two objets: 
+There are 2 ways to associate two objets: 
+1/classic
+2/using a "macro"
+
+User Interface. If you specify ManyToMany=... the class UserApp is hided.
+
+
