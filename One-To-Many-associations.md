@@ -11,7 +11,7 @@
         public virtual HasMany<Hand> Hands { get; set; }
     }
     [PrimaryKey("Id")]
-     public class Hand: InterceptedObject
+    public class Hand: InterceptedObject
     {
        /* primary key */
        public virtual string Id { get; set; }
