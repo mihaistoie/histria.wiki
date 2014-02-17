@@ -9,10 +9,11 @@ The solution is to declare an another entity (associative entity) to hold the ne
 ```c#
     public class User: InterceptedObject
     {
-        [Association(Relation.Composition, Inv="User", Min=0, ManyToMany=typeof(Application))]
+        [Association(Relation.Composition, Inv="User", Min=0)]
         public virtual HasMany<UserApp> Applications { get; set; }
     }
 
+    [AssociativeEntity]
     public class UserApp: InterceptedObject
     {
        [Association(Relation.Composition, Inv="Applications")]
