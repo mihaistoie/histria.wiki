@@ -2,4 +2,6 @@ String validation:
 * MaxLength 
 * MinLength
 * Pattern
-* Formats:  none / Email address/Web address/Password 
+* Formats:  Email address / Web address / Phone Number/  Password 
+
+Example: 
