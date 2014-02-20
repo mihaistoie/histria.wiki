@@ -29,6 +29,6 @@ The solution is to declare an another entity (associative entity) to hold the ne
     }
 ```
 
-In Sikia, when you are modeling a many-to-many relationship, you have to choose which side is a composition.
+In Sikia, when you  modeling a many-to-many relationship, you have to choose which side is a composition.
 
 
