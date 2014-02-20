@@ -29,10 +29,6 @@ The solution is to declare an another entity (associative entity) to hold the ne
     }
 ```
 
-There are 2 ways to associate two objets: 
-1/classic
-2/using a "macro"
-
-User Interface. If you specify ManyToMany=... the class UserApp is hided.
+In Sikia, when you are modeling a many-to-many relationship, you have to choose on what side is a composition.
 
 
