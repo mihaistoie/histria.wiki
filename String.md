@@ -2,7 +2,7 @@ Validation of string instances:
 * MaxLength 
 * MinLength
 * Pattern
-* Formats:  Email address / Web address / Phone Number/  Password 
-* Template - a shortcut  
+* Format:  Email address / Web address / Phone Number/  Password 
+* Template - a predefined template (MaxLenth, MinLength, Pattern, Format)  
 
 Example: 
