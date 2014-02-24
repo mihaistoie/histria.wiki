@@ -35,5 +35,5 @@
 > What means **CountryCode==CountryCode** ?
 
 * CodeCountry is read only for the relationship "City" 
-* When you set ```c# address.Country = aCountry; ``` --> automatically address.City will be set null
+* When you set ``` address.Country = aCountry; //automatically address.City will be set null ``` 
 * When you set address.City = aCity; --> there is a control: aCity.Country == address.Country
