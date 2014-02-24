@@ -13,7 +13,7 @@
         public virtual string CountryCode { get; set; }
         public virtual string CityCode { get; set; }
         public virtual string ZipCode { get; set; }
-        [Association(Relation.Association, ForeignKey = "CountryCode=Country", Min = 1)]
+        [Association(Relation.Association, ForeignKey = "CountryCode=Code", Min = 1)]
         public virtual HasOne<Country> Country { get; set; }
     }
 
@@ -24,10 +24,10 @@
         public virtual string CountryCode { get; set; }
         public virtual string CityCode { get; set; }
         public virtual string ZipCode { get; set; }
-        [Association(Relation.Association, ForeignKey="Country")]
+        [Association(Relation.Association, ForeignKey = "CountryCode=Code")]
         public virtual HasOne<Country> Country { get; set; }
         //Wow!! == ? What is this ?
-        [Association(Relation.Association, ForeignKey = "CountryCode==Country,ZipCode=CityCode,ZipCode=ZipCode")]
+        [Association(Relation.Association, ForeignKey = "CountryCode==CountryCode,ZipCode=CityCode,ZipCode=ZipCode")]
         public virtual HasOne<City> City { get; set; }
     }
 ```
