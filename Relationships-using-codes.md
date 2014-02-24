@@ -31,3 +31,5 @@
         public virtual HasOne<City> City { get; set; }
     }
 ```
+
+****CountryCode==CountryCode
