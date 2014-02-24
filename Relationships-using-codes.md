@@ -1,7 +1,7 @@
 <<
 
 ```c#
-        [PrimaryKey("Code")]
+    [PrimaryKey("Code")]
     public class Country: InterceptedObject
     {
         public virtual string Code { get; set; }
