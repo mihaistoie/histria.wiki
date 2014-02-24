@@ -1,1 +1,33 @@
 <<
+
+```c#
+        [PrimaryKey("Code")]
+    public class Country: InterceptedObject
+    {
+        public virtual string Code { get; set; }
+    }
+
+    [PrimaryKey("CountryCode,City,ZipCode")]
+    public class City: InterceptedObject
+    {
+        public virtual string CountryCode { get; set; }
+        public virtual string CityCode { get; set; }
+        public virtual string ZipCode { get; set; }
+        [Association(Relation.Association, ForeignKey = "CountryCode=Country", Min = 1)]
+        public virtual HasOne<Country> Country { get; set; }
+    }
+
+    [PrimaryKey("Id")]
+    public class Address: InterceptedObject
+    {
+        public virtual string Id { get; set; }
+        public virtual string CountryCode { get; set; }
+        public virtual string CityCode { get; set; }
+        public virtual string ZipCode { get; set; }
+        [Association(Relation.Association, ForeignKey="Country")]
+        public virtual HasOne<Country> Country { get; set; }
+        //Wow!! == ? What is this ?
+        [Association(Relation.Association, ForeignKey = "CountryCode==Country,ZipCode=CityCode,ZipCode=ZipCode")]
+        public virtual HasOne<City> City { get; set; }
+    }
+```
