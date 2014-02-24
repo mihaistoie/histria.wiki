@@ -34,5 +34,4 @@
 
 > What means > sss **CountryCode==CountryCode** ?
 
-***
-
+* <CodeCountry> is read only for the relationship "City"  
