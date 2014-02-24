@@ -1,5 +1,5 @@
 <<
-
+![Class diagram](https://raw.github.com/mihaistoie/sikia/master/images/associationbycodes.png)
 ```c#
     [PrimaryKey("Code")]
     public class Country: InterceptedObject
