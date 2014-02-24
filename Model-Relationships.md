@@ -3,4 +3,5 @@
 3. [Many-To-Many Relationships](./Many-To-Many-Relationships)
 
 Complex examples: 
-* Relationships using codes
+* [Relationships using codes](./Relationships-using-codes)
+
