@@ -7,7 +7,7 @@
         public virtual string Code { get; set; }
     }
 
-    [PrimaryKey("CountryCode,CountryCode,ZipCode")]
+    [PrimaryKey("CountryCode,CityCode,ZipCode")]
     public class City: InterceptedObject
     {
         public virtual string CountryCode { get; set; }
