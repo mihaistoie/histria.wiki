@@ -1,7 +1,7 @@
-Structure of ModelManager
+##Structure of ModelManager
 
-![ModelManager](https://raw.github.com/mihaistoie/sikia/master/images/ModelManager.png)
+![M odelManager](https://raw.github.com/mihaistoie/sikia/master/images/ModelManager.png)
 
-Structure of ClassInfoItem
+##Structure of ClassInfoItem
 
 ![ClassInfoItem](https://raw.github.com/mihaistoie/sikia/master/images/classiotem.png)
