@@ -6,4 +6,4 @@
 ###Structure of ClassInfoItem
 
 
-![ClassInfoItem](https://raw.github.com/mihaistoie/sikia/master/images/classiotem.png)
+![ClassInfoItem](https://raw.github.com/mihaistoie/sikia/master/images/ClassInfoItem.png)
