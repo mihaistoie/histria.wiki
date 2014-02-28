@@ -5,5 +5,5 @@ Welcome to the sikia wiki!
 * User interface
 
 Developer resources
-[Model Structure ](Model Structure )
+* [Model Structure ](Model Structure )
 
