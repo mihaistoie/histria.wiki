@@ -1,4 +1,4 @@
-![Class diagram](https://raw.github.com/mihaistoie/sikia/master/images/associationbycodes.png)
+![Class diagram](https://raw.github.com/mihaistoie/histria/master/images/associationbycodes.png)
 
 ```c#
     [PrimaryKey("Code")]
