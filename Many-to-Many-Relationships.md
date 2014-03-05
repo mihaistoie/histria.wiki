@@ -1,10 +1,10 @@
 Sikia model does not offer direct support to many-to-many relationship.
 
-![Many to Many Association](https://raw.github.com/mihaistoie/sikia/master/images/ManyToMany.png)
+![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/ManyToMany.png)
 
 The solution is to declare an another entity (associative entity) to hold the necessary information for this relationship. 
 
-![Many to Many Association](https://raw.github.com/mihaistoie/sikia/master/images/ManyToManyWithAssociate.png)
+![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/ManyToManyWithAssociate.png)
 
 ```c#
     public class User: InterceptedObject
@@ -29,6 +29,6 @@ The solution is to declare an another entity (associative entity) to hold the ne
     }
 ```
 
-In Sikia, when you  modeling a many-to-many relationship, you have to choose which side is a composition.
+In Histria, when you  modeling a many-to-many relationship, you have to choose which side is a composition.
 
 
