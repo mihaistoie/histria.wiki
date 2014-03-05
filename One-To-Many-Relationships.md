@@ -1,5 +1,5 @@
 ### One-To-Many Composition
-![Composition](https://raw.github.com/mihaistoie/sikia/master/images/composition1n.png)
+![Composition](https://raw.github.com/mihaistoie/histria/master/images/composition1n.png)
 ```c#
     [PrimaryKey("Id")]
     public class HumanBody: InterceptedObject
@@ -41,7 +41,7 @@
 ```
 
 ### One-Way Association
-![One-way association](https://raw.github.com/mihaistoie/sikia/master/images/associationoneway1-n.png)
+![One-way association](https://raw.github.com/mihaistoie/histria/master/images/associationoneway1-n.png)
 ```c#
     public class User: InterceptedObject
     {
