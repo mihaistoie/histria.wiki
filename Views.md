@@ -1,5 +1,7 @@
 A View (of model) is a representation of model.  It may have its own properties, rules and methods.
 
+Example: **A view of a Model**
+
 ```c#
     ///<summary>
     /// Model (Entity) "User"
@@ -46,3 +48,4 @@ A View (of model) is a representation of model.  It may have its own properties,
     
 ```
 
+Example: **A standalone view (no model entity behind)**
