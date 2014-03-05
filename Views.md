@@ -1,4 +1,4 @@
-A View (of model) is a representation of model. It can have onws properies and owns rules and methods.
+A View (of model) is a representation of model. It can have owns properies and owns rules and methods.
 
 ```c#
     public class User : BaseModel
