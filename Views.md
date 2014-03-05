@@ -1,4 +1,4 @@
-A View (of model) is a representation of model.  It may have its own properties  rules and methods.
+A View (of model) is a representation of model.  It may have its own properties, rules and methods.
 
 ```c#
     ///<summary>
@@ -45,3 +45,4 @@ A View (of model) is a representation of model.  It may have its own properties 
     }
     
 ```
+
