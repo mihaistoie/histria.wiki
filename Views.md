@@ -24,7 +24,7 @@ Example: **A view of a Model**
     public class UserViewList : BaseView<User>
     {
         ///<summary>
-        /// Properties edxosed from User
+        /// Properties exposed from User
         ///</summary>  
         public virtual string FirstName { get; set; }
         public virtual string LastName { get; set; }
@@ -49,3 +49,17 @@ Example: **A view of a Model**
 ```
 
 Example: **A standalone view (no model entity behind)**
+
+```c#
+    ///<summary>
+    /// A standalone view
+    ///</summary>  
+    public class UserReportSelctions : BaseView
+    {
+        [Display("Start First Name")]
+        public virtual string StartFirstName { get; set; }
+        [Display("End First Name")]
+        public virtual string EndLastName { get; set; }
+    }
+
+```
