@@ -1,1 +1,1 @@
-A business rule is a statement that defines or constrains some aspect of the business. It is intended to assert business structure or to control or influence the behavior of the business. 
+A business rule is a statement that defines or constrains some aspect of the business. 
