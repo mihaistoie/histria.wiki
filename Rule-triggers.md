@@ -31,4 +31,18 @@ Example: **Sales orders**
     }
 ```
 
+* Business Rules
 
+ ```c#
+    [RulesFor(typeof(OrderLine))]
+    public class PlugInCustomer : IPluginModel
+    {
+        [Rule(Rule.Propagation, Property = "DecQty")]
+        [Rule(Rule.Propagation, Property = "UnitPrice")]
+        [Display("Calculate Sales Line Price")]
+        public static void LinePrice(OrderLine target)
+        {
+            target.Price = target.DecQty + target.UnitPrice;
+        }
+    }
+```
