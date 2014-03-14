@@ -32,8 +32,9 @@ Example: **Sales orders**
 ```
 
 * Business Rules
-Rule: The price is: quantity * unit price.
-Triggers: The unit price or quantity change.
+
+**Rule:** The price is: quantity * unit price.
+**Triggers:** The unit price or quantity change.
 
  ```c#
     [RulesFor(typeof(OrderLine))]
@@ -49,8 +50,9 @@ Triggers: The unit price or quantity change.
     }
 ```
 * Interfece Rules
-Rule: Price and Quantity are disabled while the product is empty.
-Triggers: Product change / After an Order Line is created.
+
+**Rule:** Price and Quantity are disabled while the product is empty.
+**Triggers:** Product change / After an Order Line is created.
 
  ```c#
     [RulesFor(typeof(OrderLine))]
