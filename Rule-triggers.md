@@ -49,11 +49,9 @@ Example: **Sales orders**
         }
     }
 ```
-* Interfece Rules
+* Interface Rules
 
-**Rule:** Price and Quantity are disabled while the product is empty.
-
-**Triggers:** Product change / After an Order Line is created.
+**Rule:** Price and Quantity are disabled while the product is empty.<p>**Triggers:** Product change / After an Order Line is created.</p>
 
  ```c#
     [RulesFor(typeof(OrderLine))]
