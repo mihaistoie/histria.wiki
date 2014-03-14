@@ -33,6 +33,9 @@ Example: **Sales orders**
 
 * Business Rules
 
+Rule: The price is: quantity * unit price.
+Triggers: The unit price or quantity change.
+
  ```c#
     [RulesFor(typeof(OrderLine))]
     public class RulesFoOrderLine : IPluginModel
