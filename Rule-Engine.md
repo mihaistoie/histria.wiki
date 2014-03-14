@@ -1,3 +1,5 @@
+Histria is a declarative, rule based, coding environment.
+
 * [Business Rules](./Business-Rules)
 * [Interface Rules](./Interface-Rules)
 * [Event-Triggered Rules](./Rule-triggers)
