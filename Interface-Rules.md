@@ -1,6 +1,5 @@
 Interface rules allow to control the UI appearance. These rules are triggered only in a data binding context.
-To define interface rules you must use the attribute !
-[State](./State)) 
+To define interface rules you must use the attribute [State](./State)) 
 
 Example: **Sales orders**
 * **UML Model**
