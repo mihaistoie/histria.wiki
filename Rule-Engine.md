@@ -1,6 +1,6 @@
 * [Business Rules](./Business-Rules)
 * [Interface Rules](./Interface-Rules)
-* [Event-Triggered Rules](./Trigger)
+* [Event-Triggered Rules](./Rule-triggers)
 
 Advantages of a Rule Engine over hand coded "if...then" approaches:
 
