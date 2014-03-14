@@ -58,7 +58,6 @@ Example: **Sales orders**
     {
         [Rule(Rule.AfterCreate)]
         [State(Rule.Propagation, Property = "Product")]
-        [Display("Calculate Sales Line Price")]
         public static void EnableControls(OrderLine target)
         {
             bool isDisabled = string.IsNullOrEmpty(target.Product);
