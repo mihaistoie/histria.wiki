@@ -52,6 +52,7 @@ Example: **Sales orders**
 * Interfece Rules
 
 **Rule:** Price and Quantity are disabled while the product is empty.
+
 **Triggers:** Product change / After an Order Line is created.
 
  ```c#
