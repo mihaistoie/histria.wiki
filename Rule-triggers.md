@@ -48,3 +48,23 @@ Example: **Sales orders**
         }
     }
 ```
+* Interfece Rules
+**Rule: Price and Quantity are disabled if the product is empty.
+**Triggers: Product change / After an Order Line is created.
+
+ ```c#
+    [RulesFor(typeof(OrderLine))]
+    public class StateRulesForOrderLine : IPluginModel
+    {
+        [Rule(Rule.AfterCreate)]
+        [State(Rule.Propagation, Property = "Product")]
+        [Display("Calculate Sales Line Price")]
+        public static void EnableControls(OrderLine target)
+        {
+            bool isDisabled = string.IsNullOrEmpty(target.Product);
+            target.Properties["UnitPrice"].IsDisabled = isDisabled;
+            target.Properties["DecQty"].IsDisabled = isDisabled;
+            target.Properties["Price"].IsDisabled = isDisabled; 
+        }
+    }
+```
