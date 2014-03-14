@@ -3,7 +3,7 @@
 * Before/After an object is deleted
 * Before/After an object is saved
 
-Examples: Sales orders
+Example: **Sales orders**
 
 ![Sales orders](https://raw.github.com/mihaistoie/histria/master/images/SalesOrder.png)
 
