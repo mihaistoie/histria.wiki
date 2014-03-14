@@ -35,7 +35,7 @@ Example: **Sales orders**
 
  ```c#
     [RulesFor(typeof(OrderLine))]
-    public class PlugInCustomer : IPluginModel
+    public class RulesFoOrderLine : IPluginModel
     {
         [Rule(Rule.Propagation, Property = "DecQty")]
         [Rule(Rule.Propagation, Property = "UnitPrice")]
