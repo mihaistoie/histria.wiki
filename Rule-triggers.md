@@ -19,6 +19,7 @@ Example: **Sales orders**
         [Association(Relation.Composition, Inv="Order")]
         public virtual HasMany<OrderLine> Lines { get; set; }
     }
+
     public class OrderLine : InterceptedObject
     {
         public virtual string Product { get; set; }
