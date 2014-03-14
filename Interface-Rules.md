@@ -1,1 +1,1 @@
-Controlling the UI Appearance
+Interface rules allow to control the UI appearance. These rules are triggered only for objects that are bind to UI.
