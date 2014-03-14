@@ -4,11 +4,11 @@
 * Before/After an object is saved
 
 Example: **Sales orders**
-* UML Model
+* **UML Model**
 
 ![Sales orders](https://raw.github.com/mihaistoie/histria/master/images/SalesOrder.png)
 
-* Entities
+* **Entities**
 
  ```c#
     public class SalesOrder : InterceptedObject
@@ -31,7 +31,7 @@ Example: **Sales orders**
     }
 ```
 
-* Business Rules
+* **Business Rules**
 
 Rule: The price is: quantity * unit price.
 
@@ -50,7 +50,7 @@ Triggers: The unit price or quantity change.
         }
     }
 ```
-* Interface Rules
+* **Interface Rules**
 
 Rule: Price and Quantity are disabled while the product is empty.
 
