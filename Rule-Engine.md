@@ -9,4 +9,3 @@ Advantages of a Rule Engine over hand coded "if...then" approaches:
 * Centralization of Knowledge
 * Understandable Rules
 
-http://help.mandrill.com/entries/25136721-What-is-the-rules-engine-
