@@ -60,7 +60,7 @@ Triggers: Product change / After an Order Line is created.
     [RulesFor(typeof(OrderLine))]
     public class StateRulesForOrderLine : IPluginModel
     {
-        [Rule(Rule.AfterCreate)]
+        [State(Rule.AfterCreate)]
         [State(Rule.Propagation, Property = "Product")]
         public static void EnableControls(OrderLine target)
         {
