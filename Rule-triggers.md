@@ -39,7 +39,7 @@ Triggers: The unit price or quantity change.
 
  ```c#
     [RulesFor(typeof(OrderLine))]
-    public class RulesFoOrderLine : IPluginModel
+    public class RulesForOrderLine : IPluginModel
     {
         [Rule(Rule.Propagation, Property = "DecQty")]
         [Rule(Rule.Propagation, Property = "UnitPrice")]
