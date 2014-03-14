@@ -5,3 +5,5 @@
 
 Examples: Sales orders
 
+![Sales orders](https://raw.github.com/mihaistoie/histria/master/images/SalesOrder.png)
+
