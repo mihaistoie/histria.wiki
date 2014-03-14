@@ -42,7 +42,7 @@ Example: **Sales orders**
         [Display("Calculate Sales Line Price")]
         public static void LinePrice(OrderLine target)
         {
-            target.Price = target.DecQty + target.UnitPrice;
+            target.Price = target.DecQty * target.UnitPrice;
         }
     }
 ```
