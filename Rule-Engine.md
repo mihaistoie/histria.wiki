@@ -3,6 +3,7 @@ Histria is a declarative, rule based, coding environment.
 * [Business Rules](./Business-Rules)
 * [Interface Rules](./Interface-Rules)
 * [Event-Triggered Rules](./Rule-triggers)
+* [Avanced rule programming](./Avanced-rule-programming)
 
 Advantages of a Rule Engine over hand coded "if...then" approaches:
 
