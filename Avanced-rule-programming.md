@@ -49,3 +49,13 @@ In the following example, we use the function **IsComingFrom** to find out who t
         }
     }
 ```
+
+More examples
+
+
+```c#
+  target.IsComingFrom("Order.VAT")
+  target.IsComingFrom("Order.*")
+  target.IsComingFrom("Lines.Price")
+  target.IsComingFrom("Lines.*")
+```
