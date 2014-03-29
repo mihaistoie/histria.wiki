@@ -1,6 +1,6 @@
 ### How to control the execution of rule
 Histria offers a mechanism to know what triggered a rule.
-
+In the following example, we use the function **IsComingFrom** to find out who triggered the rule.
  ```c#
     public class SalesOrder : InterceptedObject
     {
