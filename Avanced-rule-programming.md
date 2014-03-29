@@ -12,7 +12,7 @@ Histria offers a mechanism to know what triggered a rule.
         public virtual Decimal GrossAmount { get; set; }
      }
 
-[RulesFor(typeof(SalesOrder))]
+    [RulesFor(typeof(SalesOrder))]
     public class PropagationRulesForOrder : IPluginModel
     {
         private static decimal VatTax = 18.33M;
@@ -40,7 +40,7 @@ Histria offers a mechanism to know what triggered a rule.
 
         //After GrossAmount Changed
         [RulePropagation("GrossAmount")]
-        public static void GrossAmounthanged(SalesOrder target)
+        public static void GrossAmountChanged(SalesOrder target)
         {
             if (target.IsComingFrom("NetAmount"))
                 return;
