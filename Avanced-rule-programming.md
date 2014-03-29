@@ -1,2 +1,51 @@
 ### How to control the execution of rule
 Histria offers a mechanism to know what triggered a rule.
+
+ ```c#
+    public class SalesOrder : InterceptedObject
+    {
+        [Display("Net Amount (excluding VAT)")]
+        public virtual Decimal NetAmount { get; set; }
+        [Display("VAT")]
+        public virtual Decimal VAT { get; set; }
+        [Display("Gross Amount (including VAT)")]
+        public virtual Decimal GrossAmount { get; set; }
+     }
+
+[RulesFor(typeof(SalesOrder))]
+    public class PropagationRulesForOrder : IPluginModel
+    {
+        private static decimal VatTax = 18.33M;
+        public static void VATForOrder(SalesOrder target)
+        {
+            target.VAT = Math.Round(target.NetAmount * VatTax / 100, 2);
+            target.GrossAmount = target.VAT + target.NetAmount;
+        }
+
+        //After NetAmount Changed     
+        [RulePropagation("NetAmount")]
+        public static void NetAmountChanged(SalesOrder target)
+        {
+            VATForOrder(target);
+        }
+
+        //After VAT Changed
+        [RulePropagation("VAT")]
+        public static void VATChanged(SalesOrder target)
+        {
+            if (target.IsComingFrom("NetAmount"))
+                return;
+            target.NetAmount = Math.Round(target.VAT * 100 / VatTax, 2);
+        }
+
+        //After GrossAmount Changed
+        [RulePropagation("GrossAmount")]
+        public static void GrossAmounthanged(SalesOrder target)
+        {
+            if (target.IsComingFrom("NetAmount"))
+                return;
+            const decimal VatTax = 18.33M; // only for demo 
+            target.NetAmount = Math.Round(target.GrossAmount * 100 / (100 + VatTax), 2);
+        }
+    }
+```
