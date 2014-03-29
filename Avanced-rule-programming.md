@@ -1,1 +1,1 @@
-### How to control the execution of a business rule
+### How to control the execution of rule
