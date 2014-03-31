@@ -6,15 +6,15 @@ In the following example, we use the function **IsComingFrom** to find out who t
     {
         [Display("Net Amount (excluding VAT)")]
         [DtNumber(Decimals = 2)]
-        public virtual Decimal NetAmount { get; set; }
+        public virtual decimal NetAmount { get; set; }
         
         [Display("VAT")]
         [DtNumber(Decimals = 2)]
-        public virtual Decimal VAT { get; set; }
+        public virtual decimal VAT { get; set; }
         
         [Display("Gross Amount (including VAT)")]
         [DtNumber(Decimals = 2)]
-        public virtual Decimal GrossAmount { get; set; }
+        public virtual decimal GrossAmount { get; set; }
      }
 
     [RulesFor(typeof(SalesOrder))]
