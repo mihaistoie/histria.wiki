@@ -5,10 +5,15 @@ In the following example, we use the function **IsComingFrom** to find out who t
     public class SalesOrder : InterceptedObject
     {
         [Display("Net Amount (excluding VAT)")]
+        [DtNumber(Decimals = 2)]
         public virtual Decimal NetAmount { get; set; }
+        
         [Display("VAT")]
+        [DtNumber(Decimals = 2)]
         public virtual Decimal VAT { get; set; }
+        
         [Display("Gross Amount (including VAT)")]
+        [DtNumber(Decimals = 2)]
         public virtual Decimal GrossAmount { get; set; }
      }
 
@@ -18,7 +23,7 @@ In the following example, we use the function **IsComingFrom** to find out who t
         private static decimal VatTax = 18.33M;
         public static void VATForOrder(SalesOrder target)
         {
-            target.VAT = Math.Round(target.NetAmount * VatTax / 100, 2);
+            target.VAT = target.NetAmount * VatTax / 100;
             target.GrossAmount = target.VAT + target.NetAmount;
         }
 
@@ -35,7 +40,7 @@ In the following example, we use the function **IsComingFrom** to find out who t
         {
             if (target.IsComingFrom("NetAmount"))
                 return;
-            target.NetAmount = Math.Round(target.VAT * 100 / VatTax, 2);
+            target.NetAmount = target.VAT * 100 / VatTax;
         }
 
         //After GrossAmount Changed
@@ -44,9 +49,9 @@ In the following example, we use the function **IsComingFrom** to find out who t
         {
             if (target.IsComingFrom("NetAmount"))
                 return;
-            const decimal VatTax = 18.33M; // only for demo 
-            target.NetAmount = Math.Round(target.GrossAmount * 100 / (100 + VatTax), 2);
+            target.NetAmount = target.GrossAmount * 100 / (100 + VatTax);
         }
+
     }
 ```
 
