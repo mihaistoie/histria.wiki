@@ -1,4 +1,4 @@
-### How to control the execution of rule
+### How to control the execution of rules
 Histria offers a mechanism to inspect the call stack of rules.
 In the following example, we use the function **IsComingFrom** to find out who triggered the rule.
  ```c#
