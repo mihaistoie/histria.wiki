@@ -41,8 +41,7 @@ Triggers: The unit price or quantity change.
     [RulesFor(typeof(OrderLine))]
     public class RulesForOrderLine : IPluginModel
     {
-        [Rule(Rule.Propagation, Property = "DecQty")]
-        [Rule(Rule.Propagation, Property = "UnitPrice")]
+        [Rule(Rule.Propagation, Property = "DecQty,UnitPrice")]
         [Display("Calculate Sales Line Price")]
         public static void LinePrice(OrderLine target)
         {
