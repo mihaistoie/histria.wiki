@@ -19,4 +19,37 @@ An example:
     }
 ```
 
-[Back to Data Modeling](./Data-modeling)
+
+```c#
+    public enum ShapeType
+    {
+        Shape, Ellipse, Circle, Rectangle
+    }
+
+    /// <summary>
+    /// Persistent Class (inherited from InterceptedDbObject)
+    /// </summary>
+    public class Shape : InterceptedDbObject
+    {
+        /// <summary>
+        /// Used for persistent inheritance
+        /// </summary>
+        public virtual ShapeType Type { get; set; }
+    }
+
+    [Inheritance("Type", ShapeType.Ellipse)]
+    public class Ellipse : Shape
+    {
+    }
+
+    [Inheritance("Type", ShapeType.Circle)]
+    public class Circle : Ellipse
+    {
+    }
+
+    [Inheritance("Type", ShapeType.Rectangle)]
+    public class Rectangle : Shape
+    {
+    }
+
+```
