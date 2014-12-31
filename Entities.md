@@ -2,7 +2,7 @@ To create a Model class (Entity) of your own, you extend **InterceptedObject** a
 
 ```c#
     [Display("Customer", Description = "Class Customer")]
-    public class Customer : InterceptedObject
+    public partial class Customer : InterceptedObject
     {
         [Display("First Name", Description = "First Name of Customer")]
         public virtual string FirstName { get; set; }
@@ -32,7 +32,7 @@ To declare a persistent entity you have inherit your class from **InterceptedDbO
     /// <summary>
     /// Persistent Class (inherited from InterceptedDbObject)
     /// </summary>
-    public class Shape : InterceptedDbObject
+    public partial class Shape : InterceptedDbObject
     {
 
     }
