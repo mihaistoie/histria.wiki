@@ -1,5 +1,7 @@
 Classes can inherit from another class.
 
+An example:
+
 ![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/inheritance.png)
 
 ```c#
