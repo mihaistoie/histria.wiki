@@ -26,4 +26,17 @@ We use [attributes](https://github.com/mihaistoie/sikia/wiki/Attributes) to asso
 
 Persistence
 To declare a persistent entity you have inherit your class from **InterceptedDbObject**. 
- 
+
+An example of persistent class:
+
+```c#
+
+    /// <summary>
+    /// Persistent Class (inherited from InterceptedDbObject)
+    /// </summary>
+    public class Shape : InterceptedDbObject
+    {
+
+    }
+
+```
