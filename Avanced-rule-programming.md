@@ -64,3 +64,5 @@ More examples
   target.IsComingFrom("Lines.Price")
   target.IsComingFrom("Lines.*")
 ```
+
+[Back to Rule Engine](./Rule-Engine)
