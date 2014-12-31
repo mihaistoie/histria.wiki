@@ -3,14 +3,13 @@ To do
 
 ![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/inheritance.png)
 
-```
+```c#
     public class Shape : InterceptedObject
     {
     }
     public class Ellipse : Shape
     {
     }
-
     public class Circle : Ellipse
     {
     }
@@ -18,4 +17,5 @@ To do
     {
     }
 ```
+
 [Back to Data Modeling](./Data-modeling)
