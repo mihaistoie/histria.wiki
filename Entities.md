@@ -1,4 +1,4 @@
-To create a Model class (Entity) of your own, you extend "InterceptedObject" and provide instance properties and instance methods.
+To create a Model class (Entity) of your own, you extend **InterceptedObject** and provide instance properties and instance methods.
 
 ```c#
     [Display("Customer", Description = "Class Customer")]
@@ -25,5 +25,5 @@ We use [attributes](https://github.com/mihaistoie/sikia/wiki/Attributes) to asso
 
 
 Persistence
-To declare a persistent entity you have inherit your class from InterceptedDbObject. 
+To declare a persistent entity you have inherit your class from **InterceptedDbObject**. 
  
