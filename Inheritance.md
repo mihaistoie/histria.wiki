@@ -1,5 +1,4 @@
-To do 
-
+Classes can inherit from another class.
 
 ![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/inheritance.png)
 
