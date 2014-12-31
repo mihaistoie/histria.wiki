@@ -32,3 +32,4 @@ The solution is to declare an another entity (associative entity) to hold the ne
 In Histria, when you  modeling a many-to-many relationship, you have to choose which side is a composition.
 
 
+[Back to Model Relationships](./Model-Relationships)
