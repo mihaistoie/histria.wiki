@@ -53,3 +53,5 @@
         public virtual HasOne<User> Initiator { get; set; }
     }
 ```
+
+[Back to Model Relationships](./Model-Relationships)
