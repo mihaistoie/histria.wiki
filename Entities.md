@@ -24,7 +24,6 @@ To create a Model class (Entity) of your own, you extend **InterceptedObject** a
 We use [attributes](https://github.com/mihaistoie/sikia/wiki/Attributes) to associate declarative information to an entity. 
 
 
-Persistence
 To declare a persistent entity you have inherit your class from **InterceptedDbObject**. 
 
 An example of persistent class:
