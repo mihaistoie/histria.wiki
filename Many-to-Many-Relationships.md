@@ -1,4 +1,4 @@
-Sikia model does not offer direct support to many-to-many relationship.
+Histria model does not offer direct support to many-to-many relationship.
 
 ![Many to Many Association](https://raw.github.com/mihaistoie/histria/master/images/ManyToMany.png)
 
