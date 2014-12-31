@@ -38,3 +38,5 @@ To declare a persistent entity you have inherit your class from **InterceptedDbO
     }
 
 ```
+
+[Back to Data Modeling](./Data-modeling)
