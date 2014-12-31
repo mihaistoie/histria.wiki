@@ -37,3 +37,5 @@
 * CodeCountry is "readonly" for the relationship "City" 
 * When you set ``` address.Country.Value = aCountry; //automatically address.City will be set null ``` 
 * When you set ``` address.City.Value = aCity; // if aCity.Country != address.Country en exception is raised``` 
+
+[Back to Model Relationships](./Model-Relationships)
