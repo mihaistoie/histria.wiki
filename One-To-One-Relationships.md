@@ -60,4 +60,4 @@ For entities that use uuids:
         public virtual BelongsTo<HumanBody> Body { get; set; }
     }
 ```
-[Back to Data Modeling](./Data-modeling)
+[Back to Model Relationships](./Model-Relationships)
