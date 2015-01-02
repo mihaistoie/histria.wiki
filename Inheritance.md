@@ -20,7 +20,8 @@ An example:
 ```
 ### Inheritance an Persistance
 
-*  Class Table Inheritance
+*  **Class Table Inheritance**
+
 Each class in a hierarchy is mapped to several tables: its own table and the tables of all parent classes
 
 ```c#
@@ -47,7 +48,8 @@ Each class in a hierarchy is mapped to several tables: its own table and the tab
 ```
 
 
-*  Single Table Inheritance
+*  **Single Table Inheritance**
+
 All classes of a hierarchy (parents and children) are mappend in a single table. 
 
 
