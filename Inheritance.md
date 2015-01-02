@@ -20,39 +20,9 @@ An example:
 ```
 ### Inheritance an Persistance
 
-*  **Class Table Inheritance**
-
-Each class in a hierarchy is mapped to several tables: its own table and the tables of all parent classes
-
-```c#
-    /// <summary>
-    /// No Persistent Class 
-    /// </summary>
-    public class Shape : InterceptedObject
-    {
-    }
-
-    /// <summary>
-    /// Persistent Class (use ELLIPSE data table)
-    /// </summary>
-    public class Ellipse : Shape, IPersistentObj
-    {
-    }
-    /// <summary>
-    /// Persistent Class (use RECTANGLE data table)
-    /// </summary>
-    public class Rectangle : Shape, IPersistentObj
-    {
-    }
-
-```
-
-
 *  **Single Table Inheritance**
 
-All classes of a hierarchy (parents and children) are mappend in a single table. 
-
-
+All classes of a hierarchy (parents and children) are mappend in a single table. We use the attribute "Inheritance" to specify the field used to identify a class in the table. This field must be an enum. 
 
 ```c#
     public enum ShapeType
@@ -87,5 +57,33 @@ All classes of a hierarchy (parents and children) are mappend in a single table.
     }
 
 ```
+
+*  **Class Table Inheritance**
+
+Each class in a hierarchy is mapped to several tables: its own table and the tables of all parent classes
+
+```c#
+    /// <summary>
+    /// No Persistent Class 
+    /// </summary>
+    public class Shape : InterceptedObject
+    {
+    }
+
+    /// <summary>
+    /// Persistent Class (use ELLIPSE data table)
+    /// </summary>
+    public class Ellipse : Shape, IPersistentObj
+    {
+    }
+    /// <summary>
+    /// Persistent Class (use RECTANGLE data table)
+    /// </summary>
+    public class Rectangle : Shape, IPersistentObj
+    {
+    }
+
+```
+
 
 [Back to Data Modeling](./Data-modeling)
