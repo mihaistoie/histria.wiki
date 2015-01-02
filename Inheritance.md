@@ -20,6 +20,7 @@ An example:
 ```
 ### Inheritance an Persistance
 
+We would like to be able to store  in the same table all classes (parents and children). For that 
 
 ```c#
     public enum ShapeType
