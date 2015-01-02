@@ -20,7 +20,37 @@ An example:
 ```
 ### Inheritance an Persistance
 
-We would like to be able to store  in the same table all classes (parents and children). For that 
+*  Class Table Inheritance
+Each class in a hierarchy is mapped to several tables: its own table and the tables of all parent classes
+
+```c#
+    /// <summary>
+    /// No Persistent Class 
+    /// </summary>
+    public class Shape : InterceptedObject
+    {
+    }
+
+    /// <summary>
+    /// Persistent Class (use ELLIPSE data table)
+    /// </summary>
+    public class Ellipse : Shape, IPersistentObj
+    {
+    }
+    /// <summary>
+    /// Persistent Class (use RECTANGLE data table)
+    /// </summary>
+    public class Rectangle : Shape, IPersistentObj
+    {
+    }
+
+```
+
+
+*  Single Table Inheritance
+All classes of a hierarchy (parents and children) are mappend in a single table. 
+
+
 
 ```c#
     public enum ShapeType
