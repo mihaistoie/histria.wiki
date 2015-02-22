@@ -38,4 +38,11 @@ public class Memo : CompositeData
     }
 }
 ```
+
+```c#
+public partial class BlogItem : InterceptedObject
+{
+    public virtual Memo Comment{ get; set; }
+}
+```
 [Back to Data Types](./Data-Types)
