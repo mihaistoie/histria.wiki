@@ -70,6 +70,8 @@ More examples
 
 ### Disabling rule execution
 
+To disable the execution of rules we use ```NoRules```.
+
 ```c#
  public static class ImportOrders
  {
