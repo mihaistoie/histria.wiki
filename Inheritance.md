@@ -1,4 +1,4 @@
-Classes can inherit from another class.
+classes can be derived from other classes.
 
 An example:
 
@@ -18,7 +18,7 @@ An example:
     {
     }
 ```
-### Inheritance an Persistance
+### Inheritance and Persistance
 
 *  **Single Table Inheritance**
 
