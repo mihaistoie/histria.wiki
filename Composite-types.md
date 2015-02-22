@@ -17,7 +17,7 @@ public class Memo : CompositeData
             if (value != _value)
             {
                 // Manually  call object change
-                ChangeProperty("Value", delegate () { _value = value; });
+                ChangePropertyValue("Value", delegate () { _value = value; });
             }
         }
     }
@@ -30,13 +30,15 @@ public class Memo : CompositeData
             if (value != _contentType)
             {
                 // Manually  call object change
-                ChangeProperty("ContentType", delegate() { _contentType = value;});
+                ChangePropertyValue("ContentType", delegate() { _contentType = value;});
             }
         }
     }
 }
 ```
+Calling``ChangePropertyValue`` ensures that business rules will be called.
 
+Using a composite type
 ```c#
 public partial class BlogItem : InterceptedObject
 {
