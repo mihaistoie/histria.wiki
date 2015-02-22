@@ -1,5 +1,5 @@
 * Basic value types
- * * string
+ * string
 * [Enumeration types](./Enumeration-Types)
 * Composite types
 * [Associations  (Entity Relationships)](./Model-Relationships)
