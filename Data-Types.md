@@ -1,5 +1,8 @@
 * Basic value types
- * string
+ * String
+ * Integer
+ * number
+ * Date / Time / DateTime
 * [Enumeration types](./Enumeration-Types)
 * Composite types
 * [Associations  (Entity Relationships)](./Model-Relationships)
