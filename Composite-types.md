@@ -1,5 +1,8 @@
 Components represent aggregations of values into a single C# type.
 
+
+**Declaring a composite type**
+
 Example: Memo: {Value: string, ContentType: string} 
 
 ```c#
