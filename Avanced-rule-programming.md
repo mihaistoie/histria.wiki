@@ -69,4 +69,6 @@ More examples
   target.IsComingFrom("Lines.*")
 ```
 
+### Disabling rule execution
+
 [Back to Rule Engine](./Rule-Engine)
