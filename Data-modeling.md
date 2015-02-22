@@ -1,4 +1,5 @@
 * [Entities](./Entities)
+* [Data Types](./Data-Types)
 * [Inheritance](./Inheritance)
 * [Modeling Entity Relationships](./Model-Relationships)
 * [Views (Views of Model Entities)](./Views)
