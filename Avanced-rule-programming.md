@@ -1,5 +1,5 @@
 * Controling the execution of rules
-* Disabling rule execution
+* Disabling rule execution(./#disabling-rule-execution)
 
 
 ### How to control the execution of rules
