@@ -11,8 +11,20 @@ public enum Gender
 };
 ```
 
-Persistance
-* numeric
-* string 
+Persistance: 
+
+By default the enum type is mapped to **smallint** ANSI SQL type.
+
+```c#
+[Db(EnumStoredAsString = true)]
+[Display("Gender", Description = "Gender of Customer")]
+public enum Gender 
+{
+  [Display("Male")]
+  Male,
+  [Display("Female")]
+  Female 
+};
+```
 
 
