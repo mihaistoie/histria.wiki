@@ -1,5 +1,5 @@
 * Controling the execution of rules
-* Disabling rule execution(./#disabling-rule-execution)
+* [Disabling rule execution](./#disabling-rule-execution)
 
 
 ### How to control the execution of rules
@@ -60,7 +60,6 @@ In the following example, we use the function **IsComingFrom** to find out who t
 ```
 
 More examples
-
 
 ```c#
   target.IsComingFrom("Order.VAT")
