@@ -13,7 +13,7 @@ public enum Gender
 
 **Persistance**
 
-By default the enum type is mapped to **smallint** ANSI SQL type.To map enum as string use attribute ``Db`` with  ``EnumStoredAsString``  as ``true``.
+By default the enum type is mapped to **smallint** ANSI SQL type.To map enum as **string** use attribute ``Db`` with  ``EnumStoredAsString``  as ``true``.
 
 ```c#
 [Db(EnumStoredAsString = true)]
