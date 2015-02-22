@@ -1,4 +1,4 @@
-* [Controling the execution of rules](#how-to-control-the-execution-of-rules)
+* [Controling rule execution](#how-to-control-the-execution-of-rules)
 * [Disabling rule execution](#disabling-rule-execution)
 
 
