@@ -17,9 +17,7 @@ public class Memo : CompositeData
             if (value != _value)
             {
                 // Manually  call object change
-                Instance.AOPChangeProperty(PropInfo, "Value", delegate () {
-                    _value = value;
-                });
+                ChangeProperty("Value", delegate () { _value = value; });
             }
         }
     }
@@ -32,10 +30,7 @@ public class Memo : CompositeData
             if (value != _contentType)
             {
                 // Manually  call object change
-                Instance.AOPChangeProperty(PropInfo, "ContentType", delegate()
-                {
-                    _contentType = value;
-                });
+                ChangeProperty("ContentType", delegate() { _contentType = value;});
             }
         }
     }
