@@ -1,10 +1,10 @@
 * Basic value types
- * String
+ * [String] (./String)
  * Integer
- * number
+ * Number
  * Date / Time / DateTime
 * [Enumeration types](./Enumeration-Types)
-* Composite types
+* [Composite types] (./Composite types)
 * [Associations  (Entity Relationships)](./Model-Relationships)
 
 
