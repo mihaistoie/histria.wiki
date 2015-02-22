@@ -1,4 +1,4 @@
-classes can be derived from other classes.
+Classes can be derived from other classes.
 
 An example:
 
