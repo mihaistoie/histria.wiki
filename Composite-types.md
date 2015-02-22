@@ -64,4 +64,22 @@ public partial class BlogItem : InterceptedObject
     }
 }
 ```
+
+```c#
+    BlogItem bi = container.Create<BlogItem>();
+    
+    //InitAfterCreate && IncHit
+    Assert.AreEqual("text/html", bi.Comment.ContentType, "Rule called");
+    Assert.AreEqual(1,  bi.RuleHit, "Rule called");
+
+    bi.Comment.Value = "Hello !";
+
+    //Calculate && IncHit
+    Assert.AreEqual(7, bi.CharCount, "Rule called");
+    Assert.AreEqual(2,  bi.RuleHit, "Rule called");
+    
+```
+
+We can declare rules trigered by subproperty changed.
+ 
 [Back to Data Types](./Data-Types)
