@@ -6,3 +6,5 @@ Validation of string instances:
 * Template - a predefined template (MaxLength, MinLength, Pattern, Format)  
 
 Example: 
+
+[Back to Data Types](./Data-Types)
