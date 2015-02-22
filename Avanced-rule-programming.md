@@ -70,4 +70,16 @@ More examples
 
 ### Disabling rule execution
 
+```c#
+ public static class ImportOrders
+ {
+     void static InitOrderFromXML(SalesOrder target, OrderData data) 
+     {
+         target.NoRules(() => {
+             target.VAT = data.VAT;
+             target.GrossAmount = data.GrossAmount;
+         });
+     }
+  }
+```
 [Back to Rule Engine](./Rule-Engine)
