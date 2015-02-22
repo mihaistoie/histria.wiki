@@ -10,3 +10,9 @@ public enum Gender
   Female 
 };
 ```
+
+Persistance
+* numeric
+* string 
+
+
