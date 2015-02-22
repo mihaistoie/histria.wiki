@@ -2,6 +2,7 @@ Components represent aggregations of values into a single C# type.
 
 Example: 
 
+```c#
     public class Memo : CompositeData
     {
         private string _value;
@@ -38,4 +39,5 @@ Example:
 
      
     }
+```
 [Back to Data Types](./Data-Types)
