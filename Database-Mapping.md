@@ -23,5 +23,17 @@ function Car (opts) {
 const LightningMcQueen = new Car({name: 'Lightning McQueen'})  
 const SallyCarrera = new Car({name: 'Sally Carrera'})  
 const Mater = new Car({name: 'Mater'})  
+
+
+function Engine (power) {  
+  this.power = power
+}
+function Car (opts) {  
+  this.name = opts.name
+  this.engine = new Engine(opts.power)
+}
+let LightningMcQueen = new Car({name: 'Lightning McQueen', power: 900})  
+let SallyCarrera = new Car({name: 'Sally Carrera', power: 500})  
+let Mater = new Car({name: 'Mater', power: 100})  
  
 ```
