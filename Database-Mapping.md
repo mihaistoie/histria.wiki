@@ -35,5 +35,7 @@ function Car (opts) {
 let LightningMcQueen = new Car({name: 'Lightning McQueen', power: 900})  
 let SallyCarrera = new Car({name: 'Sally Carrera', power: 500})  
 let Mater = new Car({name: 'Mater', power: 100})  
+
+Mater = undefined;
  
 ```
