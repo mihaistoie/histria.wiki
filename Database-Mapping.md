@@ -15,5 +15,13 @@ function Car (opts) {
 }
 
 const LightningMcQueen = new Car({name: 'Lightning McQueen'}) 
+
+function Car (opts) {  
+  this.name = opts.name
+}
+
+const LightningMcQueen = new Car({name: 'Lightning McQueen'})  
+const SallyCarrera = new Car({name: 'Sally Carrera'})  
+const Mater = new Car({name: 'Mater'})  
  
 ```
