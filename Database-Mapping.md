@@ -88,7 +88,7 @@ function foo(arg) {
 }
 
 function foo(arg) {
-    this.bar = "this is a hidden global variable";
+    this.bar = "potential accidental global";
 }
 
 
