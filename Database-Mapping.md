@@ -82,4 +82,13 @@ function removeButton() {
     // The button is a direct child of body.
     document.body.removeChild(document.getElementById('button'));
 }
+
+function foo(arg) {
+    bar = "this is a hidden global variable";
+}
+
+function foo(arg) {
+    window.bar = "this is a hidden global variable";
+}
+
 ```
