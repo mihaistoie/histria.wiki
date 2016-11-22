@@ -53,6 +53,15 @@ var replaceThing = function () {
     }
   };
 };
-setInterval(replaceThing, 1000)  
+setInterval(replaceThing, 1000) 
+
+function LeakingClass() {
+}
+var leaks = [];
+setInterval(function() {
+  for (var i = 0; i < 100; i++) {
+    leaks.push(new LeakingClass);
+  }
+}, 1000); 
  
 ```
