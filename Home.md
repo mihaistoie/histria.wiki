@@ -1,6 +1,6 @@
 Welcome to  Histria wiki!
 
-* [Data Modeling] (./Data-modeling)
+* [Data Modeling] (./Data-Modeling)
 * [Rule Engine](./Rule-Engine)
 * [Database mapping] (./Database-Mapping)
 * User interface
